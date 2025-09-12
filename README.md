@@ -23,10 +23,10 @@
 
 </br>
 </br>
-</br>
-	<align="right"> Symbol of Perseverance and Tenacity. <br>
-	<align="right"> February 27, 1996 – September 9, 2025
-</br>
+<div style="text-align: right;">
+  Symbol of Perseverance and Tenacity.<br>
+  February 27, 1996 – September 9, 2025
+</div>
 </br>
 </br>
 </br>
