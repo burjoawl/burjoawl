@@ -1,30 +1,22 @@
-<!-- HEADER -->
 <h1>Selamat Datang!<br>Welcome!</h1>
-<hr/>
+<hr>
 
-<!-- INTRO + AVATAR (2 kolom) -->
-<table>
-  <tr>
-    <td>
-      <p>
-        Hi! My name is Farhan.<br>
-        I'm from Indonesia and currently living in Jakarta.<br>
-        Geologist &mdash; Junior Data Scientist &mdash; HSE Officer &mdash; Junior Data Management
-      </p>
-    </td>
-    <td align="right" valign="top">
-      <img src="assets/haru_urara.gif" alt="GIF2" width="220" height="220">
-    </td>
-  </tr>
-</table>
+<!-- AVATAR KANAN -->
+<img src="assets/haru_urara.gif" alt="GIF2" align="right" width="220" height="220">
 
-<!-- QUOTE / EPITAPH (RATA KANAN) -->
+Hi! My name is Farhan.  
+I'm from Indonesia and currently living in Jakarta.  
+Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
+
+<br>
+
 <p align="right">
   <em>Symbol of Perseverance and Tenacity.</em><br>
   February 27, 1996 &ndash; September 9, 2025
 </p>
 
-<!-- BADGES (TENGAH) -->
+<br>
+
 <p align="center">
   <a href="https://github.com/burjoawl">
     <img src="https://img.shields.io/badge/GitHub-636e72?style=flat-square" alt="GitHub">
@@ -43,7 +35,6 @@
   </a>
 </p>
 
-<!-- PORTFOLIO -->
 <details>
 <summary><strong><a href="https://github.com/burjoawl/Burrs_Portofolio">Portofolio</a></strong></summary>
 
@@ -70,22 +61,3 @@
   - <a href="https://github.com/burjoawl/Discord_Bot">Discord Bot</a>
 
 </details>
-
-<br>
-
-
-
-<!--
-**burjoawl/burjoawl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
