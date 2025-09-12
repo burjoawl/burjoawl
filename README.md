@@ -1,17 +1,15 @@
-<h1>Selamat Datang!<br>Welcome!</h1>
+<h3>Selamat Datang!<br>Welcome!</h3>
 
-<!-- AVATAR KANAN -->
-<img src="assets/haru_urara.gif" alt="GIF2" align="right" width="220" height="220">
+<!-- BLOK KANAN: GIF + EPITAPH -->
+<div align="right">
+  <img src="assets/haru_urara.gif" alt="GIF2" width="220" height="220"><br>
+  <em>Symbol of Perseverance and Tenacity.</em><br>
+  February 27, 1996 &ndash; September 9, 2025
+</div>
 
 Hi! My name is Farhan.  
 I'm from Indonesia and currently living in Jakarta.  
 Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
-
-<!-- TEKS DI BAWAH GIF -->
-<p align="right">
-  <em>Symbol of Perseverance and Tenacity.</em><br>
-  February 27, 1996 &ndash; September 9, 2025
-</p>
 
 <br>
 
