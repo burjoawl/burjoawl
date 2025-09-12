@@ -1,5 +1,4 @@
 <h1>Selamat Datang!<br>Welcome!</h1>
-<hr>
 
 <!-- AVATAR KANAN -->
 <img src="assets/haru_urara.gif" alt="GIF2" align="right" width="220" height="220">
@@ -8,16 +7,14 @@ Hi! My name is Farhan.
 I'm from Indonesia and currently living in Jakarta.  
 Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
 
-<br>
-
+<!-- TEKS DI BAWAH GIF -->
 <p align="right">
   <em>Symbol of Perseverance and Tenacity.</em><br>
   February 27, 1996 &ndash; September 9, 2025
 </p>
+
 <br>
-<br>
-<br>
-<br>
+
 <p align="center">
   <a href="https://github.com/burjoawl">
     <img src="https://img.shields.io/badge/GitHub-636e72?style=flat-square" alt="GitHub">
