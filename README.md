@@ -1,4 +1,4 @@
-<h3>Selamat Datang!<br>Welcome!</h3>
+<h3>Selamat Datang! Welcome!</h3>
 
 <!-- GIF di kanan -->
 <img src="assets/haru_urara.gif" alt="GIF2" align="right" width="220" height="220">
