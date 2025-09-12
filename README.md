@@ -1,31 +1,22 @@
 <h3>Selamat Datang!<br>Welcome!</h3>
 
-<!-- BLOK KANAN: GIF + EPITAPH -->
-<div align="right">
-  <img src="assets/haru_urara.gif" alt="GIF2" width="220" height="220"><br>
-  <em>Symbol of Perseverance and Tenacity.</em><br>
-  February 27, 1996 &ndash; September 9, 2025
-</div>
+<!-- GIF di kanan -->
+<img src="assets/haru_urara.gif" alt="GIF2" align="right" width="220" height="220">
 
-Hi! My name is Farhan.  
-I'm from Indonesia and currently living in Jakarta.  
+Hi! My name is Farhan.<br>
+I'm from Indonesia and currently living in Jakarta.<br>
 Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
 
-<br>
+<p align="right">
+  <em>Symbol of Perseverance and Tenacity.</em><br>
+  February 27, 1996 &ndash; September 9, 2025
+</p>
 
 <p align="center">
-  <a href="https://github.com/burjoawl">
-    <img src="https://img.shields.io/badge/GitHub-636e72?style=flat-square" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/farhan-salimuddin">
-    <img src="https://img.shields.io/badge/LinkedIn-0984e3?style=flat-square" alt="LinkedIn">
-  </a>
-  <a href="https://burjoawl.github.io/cv">
-    <img src="https://img.shields.io/badge/CV-8A2BE2?style=flat-square" alt="Curriculum Vitae">
-  </a>
-  <a href="https://unsplash.com/@farhnsalimuddin">
-    <img src="https://img.shields.io/badge/Unsplash-000?style=flat-square" alt="Unsplash">
-  </a><br>
+  <a href="https://github.com/burjoawl"><img src="https://img.shields.io/badge/GitHub-636e72?style=flat-square" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/farhan-salimuddin"><img src="https://img.shields.io/badge/LinkedIn-0984e3?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://burjoawl.github.io/cv"><img src="https://img.shields.io/badge/CV-8A2BE2?style=flat-square" alt="Curriculum Vitae"></a>
+  <a href="https://unsplash.com/@farhnsalimuddin"><img src="https://img.shields.io/badge/Unsplash-000?style=flat-square" alt="Unsplash"></a><br>
   <a href="https://u8views.com/github/burjoawl">
     <img src="https://u8views.com/api/v1/github/profiles/54223308/views/day-week-month-total-count.svg" alt="Profile views">
   </a>
