@@ -11,6 +11,8 @@
 </br>
 <p>
 	<img hight="300" width="200" alt="GIF2" align="right" src="assets/haru_urara.gif">
+	Symbol of Perseverance and Tenacity.
+	February 27, 1996 – September 9, 2025
 </br>
 </br>
 </br>
