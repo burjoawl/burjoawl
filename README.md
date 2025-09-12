@@ -6,7 +6,11 @@
 Hi! My name is Farhan.<br>
 I'm from Indonesia and currently living in Jakarta.<br>
 Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
-
+<br>
+<br>
+<br>
+<br>
+<br>
 <p align="right">
   <em>Symbol of Perseverance and Tenacity.</em><br>
   February 27, 1996 &ndash; September 9, 2025
