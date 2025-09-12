@@ -10,7 +10,7 @@
 
 </br>
 <p>
-	<img hight="400" width="300" alt="GIF2" align="right" src="assets/haru_urara.gif">
+	<img hight="300" width="200" alt="GIF2" align="right" src="assets/haru_urara.gif">
 </br>
 </br>
 </br>
