@@ -8,14 +8,17 @@ I'm from Indonesia and currently living in Jakarta.<br>
 Geologist — Junior Data Scientist — HSE Officer — Junior Data Management
 <br>
 <br>
-<br>
-<br>
-<br>
+
 <p align="right">
   <em>Symbol of Perseverance and Tenacity.</em><br>
   February 27, 1996 &ndash; September 9, 2025
 </p>
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <p align="center">
   <a href="https://github.com/burjoawl"><img src="https://img.shields.io/badge/GitHub-636e72?style=flat-square" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/farhan-salimuddin"><img src="https://img.shields.io/badge/LinkedIn-0984e3?style=flat-square" alt="LinkedIn"></a>
