@@ -16,9 +16,9 @@
 </br>
 </br>
 </br>
-	My name is Farhan, I'm a Data Scientist📝. <br>
+	Hi! My name is Farhan. <br>
 	I'm From Indonesia and currently stay in Jakarta. <br>
-	Geologist - Junior Data Scientist
+	Geologist - Junior Data Scientist - HSE Officer - Junior Data Management
 
 </br>
 </br>
